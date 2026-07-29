@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Compass Navbar Toggle",
+  "version": "1.0.0",
+  "description": "Toggles the Compass product navbar so you can reach a window's close button when it gets hidden behind it.",
+  "author": "Simon Tyler",
+  "homepage_url": "https://proceptualdivide.blogspot.com/2026/07/compass-navbar-toggle.html",
+  "action": {
+    "default_title": "Toggle Compass navbar",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "declarativeContent"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

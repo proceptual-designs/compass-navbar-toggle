@@ -1,0 +1,10 @@
+# Build output (regenerate with scripts/build-dist.py)
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
