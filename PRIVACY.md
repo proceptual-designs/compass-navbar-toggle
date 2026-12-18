@@ -18,4 +18,4 @@ The extension has no background network requests, no analytics, no remote code, 
 
 ## Contact
 
-Questions about this policy can be sent to simonjtyler@gmail.com.
+Questions about this policy can be sent to simon@proceptual.dev.
