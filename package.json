@@ -1,0 +1,17 @@
+{
+  "name": "compass-navbar-toggle",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Browser extension: toggles the Compass navbar (development tools only; the extension itself needs no build).",
+  "scripts": {
+    "lint": "web-ext lint",
+    "build": "web-ext lint && web-ext build --overwrite-dest"
+  },
+  "webExt": {
+    "sourceDir": "extension",
+    "artifactsDir": "dist"
+  },
+  "devDependencies": {
+    "web-ext": "^10.10.0"
+  }
+}

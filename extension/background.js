@@ -1,4 +1,8 @@
 chrome.runtime.onInstalled.addListener(() => {
+  // Firefox has no declarativeContent. There the icon stays enabled
+  // everywhere, and the URL check in onClicked limits it to Compass.
+  if (!chrome.declarativeContent) return;
+
   chrome.action.disable();
   chrome.declarativeContent.onPageChanged.removeRules(undefined, () => {
     chrome.declarativeContent.onPageChanged.addRules([
@@ -21,7 +25,7 @@ chrome.action.onClicked.addListener((tab) => {
   if (!tab.id) return;
 
   const url = tab.url || "";
-  if (!/^https:\/\/([a-z0-9-]+\.)?compass\.education\//i.test(url)) {
+  if (!/^https:\/\/([a-z0-9-]+\.)*compass\.education\//i.test(url)) {
     console.warn("Compass Navbar Toggle: only works on https://*.compass.education/ domains.");
     return;
   }
