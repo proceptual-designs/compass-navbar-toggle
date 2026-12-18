@@ -20,6 +20,7 @@ extension/            everything that ships; this folder is the extension and th
   background.js       service worker (Chrome) / background script (Firefox): all the logic
   icons/              16, 48, 128 px, from a user-supplied source image
 PRIVACY.md            privacy policy; a public copy is linked from the store listings
+LICENSE               MIT
 package.json          dev tooling only: web-ext; the extension has no build step
 dist/                 build output (git-ignored)
 ```
