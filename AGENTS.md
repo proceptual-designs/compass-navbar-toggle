@@ -55,7 +55,9 @@ store submission forms expect the policy and the permission justifications to ag
 
 - `background` lists both `service_worker` (Chrome) and `scripts` (Firefox). Each browser uses
   its own key and ignores the other; Chrome does so from version 121, hence
-  `minimum_chrome_version`.
+  `minimum_chrome_version`. Chrome still shows a warning on `chrome://extensions`
+  ("'background.scripts' requires manifest version of 2 or lower"); it is expected and harmless,
+  and accepting it is the price of one manifest for both browsers.
 - `browser_specific_settings.gecko` holds the add-on ID, `strict_min_version` 140 (the first
   desktop version that reads `data_collection_permissions`; `gecko_android` sets 142, the Android
   equivalent) and `data_collection_permissions: none`, which addons.mozilla.org requires for new
@@ -97,7 +99,8 @@ stored credentials or faked hostnames. Check by hand before each release:
 
 1. **Chrome:** `chrome://extensions` → Developer mode → **Load unpacked** → `extension/`. The
    icon is greyed out on other sites and enabled on a Compass page; each click hides or shows
-   the navbar.
+   the navbar. The `background.scripts` warning is expected (see above); anything else on the
+   extension's Errors page is not.
 2. **Firefox:** `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** →
    `extension/manifest.json`. The icon is enabled everywhere but only acts on Compass; each click
    on Compass hides or shows the navbar.
