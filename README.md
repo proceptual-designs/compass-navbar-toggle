@@ -4,6 +4,8 @@ A browser extension for Chrome and Firefox that hides or shows the Compass navig
 click. Sometimes a Compass learning-task window opens in the wrong place and its close button ends
 up behind the navbar; hide the navbar, close the window, and show the navbar again.
 
+Not affiliated with or endorsed by Compass Education.
+
 ## Install
 
 ### Chrome, Edge or another Chromium browser (version 121 or later)
