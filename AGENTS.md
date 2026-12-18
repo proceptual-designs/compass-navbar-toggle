@@ -103,7 +103,8 @@ stored credentials or faked hostnames. Check by hand before each release:
    extension's Errors page is not.
 2. **Firefox:** `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** →
    `extension/manifest.json`. The icon is enabled everywhere but only acts on Compass; each click
-   on Compass hides or shows the navbar.
+   on Compass hides or shows the navbar. A warning about the `declarativeContent` permission is
+   expected.
 3. `npm run lint` shows only the 7 known warnings.
 
 ## Release
